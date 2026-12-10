@@ -224,6 +224,10 @@ h3 {
 
 .nav__mark { transition: color 0.35s var(--ease); }
 
+.nav:not(.is-scrolled) .nav__brand,
+.nav:not(.is-scrolled) .nav__links a,
+.nav:not(.is-scrolled) .nav__tel { text-shadow: 0 1px 14px rgba(0, 0, 0, 0.32); }
+
 /* ---------- mobile menu ---------- */
 
 .menu {
@@ -288,7 +292,7 @@ body.is-locked { overflow: hidden; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(8, 8, 9, 0.62) 0%, rgba(8, 8, 9, 0.32) 34%, rgba(8, 8, 9, 0.55) 72%, rgba(8, 8, 9, 0.82) 100%);
+    linear-gradient(180deg, rgba(8, 8, 9, 0.82) 0%, rgba(8, 8, 9, 0.46) 16%, rgba(8, 8, 9, 0.28) 38%, rgba(8, 8, 9, 0.56) 72%, rgba(8, 8, 9, 0.86) 100%);
 }
 
 .hero__content {
