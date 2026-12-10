@@ -752,6 +752,7 @@ body.is-locked { overflow: hidden; }
   .btn { min-height: 46px; padding: 0 22px; font-size: 15px; flex: 1 1 auto; }
 
   .statement__lede { text-align: left; }
+  .statement__inner { text-align: left; }
   .statement__title { max-width: none; }
 
   .bento { display: flex; flex-direction: column; gap: 10px; }
