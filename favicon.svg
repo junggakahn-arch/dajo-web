@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="다조에프앤에스">
+  <rect width="64" height="64" rx="14" fill="#1d1d1f"/>
+  <g fill="none" stroke="#c2a276" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 30h38c0 10.5-8.5 18-19 18s-19-7.5-19-18Z"/>
+    <path d="M23.5 23.5c0-2.8 3.4-3.4 3.4-6.2M32 21.5c0-2.8 3.4-3.4 3.4-6.2M40.5 23.5c0-2.8 3.4-3.4 3.4-6.2"/>
+  </g>
+</svg>
